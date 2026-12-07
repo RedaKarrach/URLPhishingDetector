@@ -1,3 +1,5 @@
+<p align="center"><img src="docs/assets/logo-wordmark.png" width="860" alt="URL Phishing Detector: explainable URL and .eml triage"></p>
+
 # URL Phishing Detector
 
 Phishing URL triage built around a **decision tree classifier** (scikit-learn), with an analyst rule
